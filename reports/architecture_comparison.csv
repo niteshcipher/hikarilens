@@ -1,0 +1,4 @@
+architecture,params_total,epochs_run,train_seconds,val_accuracy,val_f1_macro,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_roc_auc
+mobilenetv2,2427588,4,71.08,0.6822,0.6712,0.678,0.6794,0.6749,0.669,0.8993
+efficientnetb0,4219175,6,132.43,0.6992,0.6998,0.6928,0.6984,0.6916,0.6909,0.9189
+custom_cnn,1209572,4,1201.27,0.25,0.1,0.25,0.0625,0.25,0.1,0.6576

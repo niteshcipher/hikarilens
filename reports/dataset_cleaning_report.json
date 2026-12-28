@@ -1,0 +1,416 @@
+{
+  "removed_empty_dirs": [
+    "C:\\Users\\nites\\Desktop\\HikariLens\\dataset\\cloud_cover"
+  ],
+  "removed_invalid": [
+    {
+      "class": "clear",
+      "file": "ccloudy10.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy11.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy12.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy13.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy3.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy5.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy6.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy7.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy8.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "clear",
+      "file": "ccloudy9.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "cloudy",
+      "file": "cloudy 3.webp",
+      "reason": "low_res:292x182"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "pcloudy17.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "pcloudy18.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "pcloudy19.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "pcloudy20.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "star_photos",
+      "file": "s19.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "star_photos",
+      "file": "s21.avif",
+      "reason": "unsupported_ext:.avif"
+    },
+    {
+      "class": "star_photos",
+      "file": "s25.avif",
+      "reason": "unsupported_ext:.avif"
+    }
+  ],
+  "removed_duplicates": [
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_10.jpg",
+      "duplicate_of": "cloudy/cloudy_10.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_11.jpg",
+      "duplicate_of": "cloudy/cloudy_11.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_12.jpg",
+      "duplicate_of": "cloudy/cloudy_12.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_13.jpg",
+      "duplicate_of": "cloudy/cloudy_13.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_14.jpg",
+      "duplicate_of": "cloudy/cloudy_1.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_15.jpg",
+      "duplicate_of": "cloudy/cloudy_14.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_16.jpg",
+      "duplicate_of": "cloudy/cloudy_15.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_17.jpg",
+      "duplicate_of": "cloudy/cloudy_16.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_18.jpg",
+      "duplicate_of": "cloudy/cloudy_17.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_19.jpg",
+      "duplicate_of": "cloudy/cloudy_18.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_20.jpg",
+      "duplicate_of": "cloudy/cloudy_19.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_21.jpg",
+      "duplicate_of": "cloudy/cloudy_20.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_22.jpg",
+      "duplicate_of": "cloudy/cloudy_21.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_23.jpg",
+      "duplicate_of": "cloudy/cloudy_22.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_24.jpg",
+      "duplicate_of": "cloudy/cloudy_23.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_25.jpg",
+      "duplicate_of": "cloudy/cloudy_24.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_26.jpg",
+      "duplicate_of": "cloudy/cloudy_25.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_27.jpg",
+      "duplicate_of": "cloudy/cloudy_26.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_28.jpg",
+      "duplicate_of": "cloudy/cloudy_27.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_29.jpg",
+      "duplicate_of": "cloudy/cloudy_28.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_30.jpg",
+      "duplicate_of": "cloudy/cloudy_29.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_31.jpg",
+      "duplicate_of": "cloudy/cloudy_30.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_32.jpg",
+      "duplicate_of": "cloudy/cloudy_31.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_33.jpg",
+      "duplicate_of": "cloudy/cloudy_32.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_34.jpg",
+      "duplicate_of": "cloudy/cloudy_33.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_35.jpg",
+      "duplicate_of": "cloudy/cloudy_34.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_36.jpg",
+      "duplicate_of": "cloudy/cloudy_35.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_37.jpg",
+      "duplicate_of": "cloudy/cloudy_36.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_38.jpg",
+      "duplicate_of": "cloudy/cloudy_37.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_39.jpg",
+      "duplicate_of": "cloudy/cloudy_38.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_4.jpg",
+      "duplicate_of": "cloudy/cloudy_2.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_40.jpg",
+      "duplicate_of": "cloudy/cloudy_39.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_41.jpg",
+      "duplicate_of": "cloudy/cloudy_40.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_42.jpg",
+      "duplicate_of": "cloudy/cloudy_41.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_43.jpg",
+      "duplicate_of": "cloudy/cloudy_42.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_44.jpg",
+      "duplicate_of": "cloudy/cloudy_43.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_45.jpg",
+      "duplicate_of": "cloudy/cloudy_44.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_46.jpg",
+      "duplicate_of": "cloudy/cloudy_45.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_47.jpg",
+      "duplicate_of": "cloudy/cloudy_46.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_48.jpg",
+      "duplicate_of": "cloudy/cloudy_47.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_49.jpg",
+      "duplicate_of": "cloudy/cloudy_48.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_5.jpg",
+      "duplicate_of": "cloudy/cloudy_3.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_50.jpg",
+      "duplicate_of": "cloudy/cloudy_49.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_6.jpg",
+      "duplicate_of": "cloudy/cloudy_4.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_7.jpg",
+      "duplicate_of": "cloudy/cloudy_5.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_8.jpg",
+      "duplicate_of": "cloudy/cloudy_6.jpg"
+    },
+    {
+      "class": "partly_cloudy",
+      "file": "partly_cloudy_9.jpg",
+      "duplicate_of": "cloudy/cloudy_9.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i1.jpg",
+      "duplicate_of": "clear/i1.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i2.jpg",
+      "duplicate_of": "clear/i2.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i3.jpg",
+      "duplicate_of": "clear/i3.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i4.jpg",
+      "duplicate_of": "clear/i4.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i5.jpg",
+      "duplicate_of": "clear/i5.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i6.jpg",
+      "duplicate_of": "clear/i6.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i7.jpg",
+      "duplicate_of": "clear/i7.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "i8.jpg",
+      "duplicate_of": "clear/i8.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "s16.jpg",
+      "duplicate_of": "partly_cloudy/pcloudy1.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "star_photos_1.jpg",
+      "duplicate_of": "cloudy/cloudy_2.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "star_photos_11.jpg",
+      "duplicate_of": "cloudy/cloudy_13.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "star_photos_2.jpg",
+      "duplicate_of": "cloudy/cloudy_5.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "star_photos_28.jpg",
+      "duplicate_of": "cloudy/cloudy_29.jpg"
+    },
+    {
+      "class": "star_photos",
+      "file": "star_photos_31.jpg",
+      "duplicate_of": "cloudy/cloudy_31.jpg"
+    }
+  ],
+  "kept_per_class": {
+    "clear": 803,
+    "cloudy": 802,
+    "partly_cloudy": 753,
+    "star_photos": 786
+  },
+  "total_kept": 3144,
+  "split_counts": {
+    "train": 2200,
+    "val": 472,
+    "test": 472
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "created_at": "2026-12-28T07:02:55.041310+00:00",
+  "architecture": "efficientnetb0",
+  "img_size": [
+    160,
+    160
+  ],
+  "model_file": "model.keras",
+  "label_map_file": "label_map.json",
+  "metrics_file": "metrics.json",
+  "hyperparameters": {
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "fine_tune_learning_rate": 5e-05,
+    "batch_size": 32,
+    "phase1_epochs": 9,
+    "phase2_fine_tune_epochs": 8,
+    "img_size": [
+      160,
+      160
+    ]
+  },
+  "summary_metrics": {
+    "accuracy": 0.7352,
+    "precision_macro": 0.7408,
+    "recall_macro": 0.7343,
+    "f1_macro": 0.7344
+  }
+}

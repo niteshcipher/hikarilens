@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Large local data / caches
+dataset/
+.keras_cache/
+data/history.db
+
+# Legacy standalone models (superseded by models/v1/)
+cnn_model.h5
+light_pollution_model.pkl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

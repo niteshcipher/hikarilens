@@ -1,0 +1,10 @@
+dataset/
+.keras_cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+*.h5
+*.pkl
+data/history.db
+check*.jpg
