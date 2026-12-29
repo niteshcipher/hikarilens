@@ -8,7 +8,6 @@ from pathlib import Path
 import cv2
 import numpy as np
 import pandas as pd
-import tensorflow as tf
 from PIL import Image, ImageOps
 from sklearn.model_selection import train_test_split
 
@@ -126,6 +125,8 @@ def create_stratified_splits(
 
 def build_augmentation_layer(seed: int = SEED) -> tf.keras.Sequential:
     """Night-sky-safe data augmentation pipeline (keeps inputs in [0, 255])."""
+    import tensorflow as tf
+
     return tf.keras.Sequential(
         [
             tf.keras.layers.RandomFlip("horizontal", seed=seed),
@@ -140,6 +141,8 @@ def build_augmentation_layer(seed: int = SEED) -> tf.keras.Sequential:
 
 
 def _decode_and_resize(path: tf.Tensor, label: tf.Tensor, img_size: tuple[int, int]) -> tuple[tf.Tensor, tf.Tensor]:
+    import tensorflow as tf
+
     raw = tf.io.read_file(path)
     # decode_image handles JPEG/PNG/BMP/GIF; fallback ensures static shape
     img = tf.io.decode_image(raw, channels=3, expand_animations=False)
@@ -160,6 +163,8 @@ def build_tf_dataset(
     shuffle: bool | None = None,
 ) -> tf.data.Dataset:
     """Build a fast tf.data.Dataset from splits CSV (handles WebP via PIL fallback if needed)."""
+    import tensorflow as tf
+
     subset = splits_df[splits_df["split"] == split].reset_index(drop=True)
     paths = subset["filepath"].astype(str).tolist()
     labels = tf.keras.utils.to_categorical(subset["label_idx"].astype(int).tolist(), num_classes=len(CLASSES))

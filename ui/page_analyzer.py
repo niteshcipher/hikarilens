@@ -8,7 +8,6 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from src.gradcam import compute_gradcam_heatmap, overlay_gradcam, summarize_heatmap_focus
 from src.pollution import estimate_light_pollution
 from src.preprocessing import load_rgb_image_bytes, prepare_image_for_model
 from ui.theme import (
@@ -84,6 +83,8 @@ def render() -> None:
 
         if run_btn:
             with st.spinner("Analyzing sky conditions, brightness, and Grad-CAM focus..."):
+                from src.gradcam import compute_gradcam_heatmap, overlay_gradcam, summarize_heatmap_focus
+
                 t0 = time.perf_counter()
                 batch = prepare_image_for_model(img_rgb, img_size)
                 if show_gradcam:
